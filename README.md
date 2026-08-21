@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Daniel Felipe Galeano Peña 👋
 
-<!--
-**Galeo2906/Galeo2906** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science Student
 
-Here are some ideas to get you started:
+I'm a **Data Science student at Universidad Externado de Colombia**, interested in data analysis, machine learning, and turning data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Tools & Technologies
+
+**Programming & Data**
+
+* Python
+* R
+* Pandas
+* NumPy
+
+**Data Visualization & BI**
+
+* Power BI
+* Excel
+* Matplotlib
+
+**Other**
+
+* Git
+* GitHub
+* Jupyter Notebook
+* Google Colab
+
+---
+
+### 📚 Currently Learning
+
+* Machine Learning
+* Data Analysis
+* Statistics
+* Data Visualization
+
+---
+
+### 📫 Contact
+
+**Email:** [galeanodaniel2906@gmail.com](mailto:galeanodaniel2906@gmail.com)
+
+**LinkedIn:** [Daniel Galeano](https://www.linkedin.com/in/daniel-galeano-a252b9330/)
+
+---
+
+*Always learning, always building.*
